@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Valores Bolívarenses</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    width: 100%;
+    font-family: 'Montserrat', sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: #850000;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.linea-dorada {
+    width: 85px;
+    height: 4px;
+    background: #d4af37;
+    margin: 0 auto 35px;
+    border-radius: 5px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #d4af37;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(87,0,0,0.20);
+}
+
+.imagen {
+    width: 100%;
+    height: 290px;
+    overflow: hidden;
+    position: relative;
+    background: #e5e5e5;
+    cursor: pointer;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transform: rotate(0deg);
+    transform-origin: center center;
+    transition: transform 1.5s ease-in-out;
+    backface-visibility: hidden;
+}
+
+.imagen:hover img {
+    transform: rotate(360deg);
+}
+
+.descripcion {
+    padding: 23px;
+    text-align: center;
+}
+
+.descripcion h3 {
+    color: #850000;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.descripcion p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.mensaje {
+    margin-top: 45px;
+    padding: 35px 25px;
+    text-align: center;
+    color: white;
+    border-radius: 14px;
+    background: linear-gradient(125deg, #570000, #850000, #b30000);
+    border: 2px solid #d4af37;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.mensaje h2 {
+    color: #f1d27a;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.mensaje p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer {
+    background: #570000;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 45px;
+    border-top: 4px solid #d4af37;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen {
+        height: 250px;
+    }
+
+    .titulo-seccion {
+        font-size: 23px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<main>
+
+    <section class="contenedor">
+
+        <h2 class="titulo-seccion">
+            NUESTROS VALORES BOLÍVARENSES
+        </h2>
+
+        <div class="linea-dorada"></div>
+
+        <section class="galeria">
+
+            <article class="tarjeta">
+
+                <section class="imagen">
+                    <img src="companerismo.png" alt="Compañeros jugando fútbol">
+                </section>
+
+                <section class="descripcion">
+
+                    <h3>Compañerismo</h3>
+
+                    <p>
+                        Compartimos momentos deportivos, apoyándonos,
+                        respetándonos y disfrutando juntos como compañeros.
+                    </p>
+
+                </section>
+
+            </article>
+
+            <article class="tarjeta">
+
+                <section class="imagen">
+                    <img src="compromiso.png" alt="Participación en eventos">
+                </section>
+
+                <section class="descripcion">
+
+                    <h3>Compromiso</h3>
+
+                    <p>
+                        Participamos con responsabilidad y dedicación
+                        en las actividades y eventos de nuestra institución.
+                    </p>
+
+                </section>
+
+            </article>
+
+            <article class="tarjeta">
+
+                <section class="imagen">
+                    <img src="amistad.png" alt="Amigos compartiendo una celebración">
+                </section>
+
+                <section class="descripcion">
+
+                    <h3>Amistad y unidad</h3>
+
+                    <p>
+                        Celebramos juntos los momentos especiales,
+                        fortaleciendo nuestros lazos de amistad y unión.
+                    </p>
+
+                </section>
+
+            </article>
+
+            <article class="tarjeta">
+
+                <section class="imagen">
+                    <img src="solidaridad.png" alt="Entrega de una canasta solidaria">
+                </section>
+
+                <section class="descripcion">
+
+                    <h3>Solidaridad</h3>
+
+                    <p>
+                        Ayudamos a quienes lo necesitan mediante acciones
+                        de generosidad, empatía y colaboración.
+                    </p>
+
+                </section>
+
+            </article>
+
+        </section>
+
+        <section class="mensaje">
+
+            <h2>¡LOS VALORES NOS HACEN MEJORES!</h2>
+
+            <p>
+                Cada acción demuestra quiénes somos.
+                Practiquemos estos valores todos los días
+                para construir una comunidad más unida y solidaria.
+            </p>
+
+        </section>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>
+        Unidad Educativa Fiscal "Provincia de Bolívar" |
+        Educación, Excelencia y Valores
+    </p>
+
+</footer>
+
+</body>
+</html>

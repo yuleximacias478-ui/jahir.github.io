@@ -1,0 +1,1081 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Deportes | Unidad Educativa Fiscal "Provincia de Bol&iacute;var"</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f4f5f7;
+    font-family: 'Montserrat', sans-serif;
+    color: #333333;
+}
+
+.contenedor {
+    width: 92%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 30px 0 50px;
+}
+
+/* PORTADA */
+
+.portada {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+    border-radius: 26px;
+    background: #680000;
+    box-shadow: 0 20px 50px rgba(80,0,0,0.28);
+    margin-bottom: 25px;
+}
+
+.portada img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portada::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+    linear-gradient(90deg,
+    rgba(75,0,0,0.94) 0%,
+    rgba(110,0,0,0.78) 45%,
+    rgba(110,0,0,0.25) 100%);
+}
+
+.portada-contenido {
+    position: relative;
+    z-index: 2;
+    width: 62%;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+    color: white;
+}
+
+.etiqueta {
+    display: inline-block;
+    width: fit-content;
+    padding: 8px 15px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 30px;
+    color: #f1d36f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.portada h1 {
+    margin: 0;
+    font-size: 45px;
+    line-height: 1.08;
+    font-weight: 900;
+}
+
+.portada h1 span {
+    color: #f1d36f;
+}
+
+.portada p {
+    max-width: 680px;
+    margin: 20px 0 0;
+    color: #f8eeee;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.boton {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 25px;
+    padding: 13px 23px;
+    border-radius: 8px;
+    background: white;
+    color: #8d0000;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #f1d36f;
+    color: #650000;
+    transform: translateY(-3px);
+}
+
+/* ESTADISTICAS */
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.estadistica {
+    background: white;
+    padding: 22px 15px;
+    text-align: center;
+    border-radius: 15px;
+    border-bottom: 4px solid #a90000;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.estadistica:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.estadistica strong {
+    display: block;
+    color: #a00000;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.estadistica span {
+    display: block;
+    margin-top: 6px;
+    color: #666666;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* TITULOS */
+
+.encabezado {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.encabezado small {
+    color: #b00000;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.encabezado h2 {
+    margin: 8px 0;
+    color: #650000;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.linea {
+    width: 70px;
+    height: 4px;
+    margin: 14px auto;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #a90000, #d4af37);
+}
+
+.encabezado p {
+    max-width: 850px;
+    margin: auto;
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* PRESENTACION */
+
+.presentacion {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+    align-items: center;
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 55px;
+}
+
+.imagen {
+    position: relative;
+    overflow: hidden;
+    border-radius: 17px;
+}
+
+.imagen img {
+    display: block;
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.imagen:hover img {
+    transform: scale(1.06);
+}
+
+.imagen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 3px solid rgba(212,175,55,0.45);
+    border-radius: 17px;
+    pointer-events: none;
+}
+
+.texto h3 {
+    margin: 0 0 15px;
+    color: #8c0000;
+    font-size: 23px;
+}
+
+.texto p {
+    margin: 0 0 15px;
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* DISCIPLINAS */
+
+.disciplinas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 55px;
+}
+
+.disciplina {
+    position: relative;
+    overflow: hidden;
+    min-height: 250px;
+    border-radius: 18px;
+    background: #650000;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.12);
+    transition: 0.4s;
+}
+
+.disciplina:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 38px rgba(0,0,0,0.18);
+}
+
+.disciplina img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.disciplina:hover img {
+    transform: scale(1.08);
+}
+
+.disciplina::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 25%,
+        rgba(60,0,0,0.88) 100%
+    );
+}
+
+.disciplina-contenido {
+    position: absolute;
+    z-index: 2;
+    left: 22px;
+    right: 22px;
+    bottom: 20px;
+    color: white;
+}
+
+.disciplina-contenido h3 {
+    margin: 0 0 7px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.disciplina-contenido p {
+    margin: 0;
+    color: #f1dddd;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* BENEFICIOS */
+
+.beneficios {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 55px;
+}
+
+.beneficio {
+    position: relative;
+    background: white;
+    padding: 25px;
+    border-radius: 17px;
+    border-left: 5px solid #a90000;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.beneficio:hover {
+    transform: translateX(6px);
+    box-shadow: 0 13px 30px rgba(0,0,0,0.11);
+}
+
+.numero {
+    color: #d4af37;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.beneficio h3 {
+    margin: 8px 0;
+    color: #8d0000;
+    font-size: 17px;
+}
+
+.beneficio p {
+    margin: 0;
+    color: #666666;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* GALERIA */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 170px;
+    gap: 12px;
+    margin-bottom: 55px;
+}
+
+.galeria-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #650000;
+}
+
+.galeria-item.grande {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.08);
+}
+
+.galeria-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 45%,
+        rgba(70,0,0,0.75)
+    );
+}
+
+.galeria-titulo {
+    position: absolute;
+    z-index: 2;
+    left: 15px;
+    bottom: 13px;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* EVENTOS */
+
+.eventos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 55px;
+}
+
+.evento {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    overflow: hidden;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.evento:hover {
+    transform: translateY(-5px);
+}
+
+.evento img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.evento-texto {
+    padding: 22px;
+}
+
+.evento-texto small {
+    color: #b00000;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.evento-texto h3 {
+    margin: 8px 0;
+    color: #750000;
+    font-size: 17px;
+}
+
+.evento-texto p {
+    margin: 0;
+    color: #666666;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* MENSAJE FINAL */
+
+.mensaje {
+    position: relative;
+    overflow: hidden;
+    padding: 50px 25px;
+    text-align: center;
+    border-radius: 23px;
+    background: linear-gradient(125deg, #620000, #a90000);
+    color: white;
+    box-shadow: 0 18px 40px rgba(80,0,0,0.22);
+}
+
+.mensaje::before,
+.mensaje::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 50%;
+}
+
+.mensaje::before {
+    width: 260px;
+    height: 260px;
+    left: -130px;
+    top: -120px;
+}
+
+.mensaje::after {
+    width: 200px;
+    height: 200px;
+    right: -100px;
+    bottom: -100px;
+}
+
+.mensaje h2 {
+    position: relative;
+    margin: 0 0 12px;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.mensaje p {
+    position: relative;
+    margin: 0 auto;
+    max-width: 750px;
+    color: #f5d875;
+    font-size: 12px;
+    line-height: 1.7;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .portada-contenido {
+        width: 75%;
+    }
+
+    .estadisticas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .disciplinas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .contenedor {
+        width: 94%;
+        padding-top: 20px;
+    }
+
+    .portada {
+        min-height: 470px;
+    }
+
+    .portada-contenido {
+        width: 100%;
+        min-height: 470px;
+        padding: 35px 25px;
+    }
+
+    .portada h1 {
+        font-size: 34px;
+    }
+
+    .presentacion,
+    .beneficios,
+    .eventos {
+        grid-template-columns: 1fr;
+    }
+
+    .disciplinas {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: 150px;
+    }
+
+    .galeria-item.grande {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .estadisticas {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-item.grande {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .encabezado h2 {
+        font-size: 25px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<section class="portada">
+
+<img src="portada.jpg" alt="Actividades deportivas de la instituci&oacute;n">
+
+<div class="portada-contenido">
+
+<div class="etiqueta">
+DEPORTE Y VIDA ACTIVA
+</div>
+
+<h1>
+El deporte nos <span>une</span>
+</h1>
+
+<p>
+La actividad deportiva es una parte fundamental de la formaci&oacute;n
+integral de nuestros estudiantes. A trav&eacute;s del deporte fortalecemos
+la disciplina, el respeto, el trabajo en equipo y el sentido de
+pertenencia a nuestra instituci&oacute;n.
+</p>
+
+<a href="#disciplinas" class="boton">
+CONOCER NUESTRAS ACTIVIDADES
+</a>
+
+</div>
+
+</section>
+
+
+<section class="estadisticas">
+
+<div class="estadistica">
+<strong>01</strong>
+<span>Trabajo en equipo</span>
+</div>
+
+<div class="estadistica">
+<strong>02</strong>
+<span>Disciplina y esfuerzo</span>
+</div>
+
+<div class="estadistica">
+<strong>03</strong>
+<span>Vida saludable</span>
+</div>
+
+<div class="estadistica">
+<strong>04</strong>
+<span>Esp&iacute;ritu deportivo</span>
+</div>
+
+</section>
+
+
+<section class="encabezado">
+
+<small>DEPORTE INSTITUCIONAL</small>
+
+<h2>Mucho m&aacute;s que una actividad</h2>
+
+<div class="linea"></div>
+
+<p>
+El deporte permite que nuestros estudiantes desarrollen capacidades
+f&iacute;sicas y personales mientras comparten experiencias, fortalecen
+amistades y representan con orgullo a la Unidad Educativa Fiscal
+"Provincia de Bol&iacute;var".
+</p>
+
+</section>
+
+
+<section class="presentacion">
+
+<div class="imagen">
+
+<img src="deportes.jpg" alt="Deportes en la instituci&oacute;n">
+
+</div>
+
+<div class="texto">
+
+<h3>Formaci&oacute;n, esfuerzo y compañerismo</h3>
+
+<p>
+Las actividades deportivas escolares contribuyen al desarrollo
+integral de los estudiantes. La pr&aacute;ctica constante permite
+fortalecer la resistencia, coordinaci&oacute;n, velocidad y condici&oacute;n
+f&iacute;sica.
+</p>
+
+<p>
+Pero el deporte tambi&eacute;n ense&ntilde;a valores. Cada entrenamiento,
+encuentro y competencia representa una oportunidad para aprender
+a trabajar en equipo, respetar a los dem&aacute;s y superar nuevos retos.
+</p>
+
+</div>
+
+</section>
+
+
+<section class="encabezado" id="disciplinas">
+
+<small>NUESTRAS DISCIPLINAS</small>
+
+<h2>Pasión por el deporte</h2>
+
+<div class="linea"></div>
+
+<p>
+Conoce algunas de las actividades deportivas que forman parte
+de la vida estudiantil y de la integraci&oacute;n de nuestra comunidad.
+</p>
+
+</section>
+
+
+<section class="disciplinas">
+
+<div class="disciplina">
+
+<img src="futbol.jpg" alt="F&uacute;tbol">
+
+<div class="disciplina-contenido">
+
+<h3>F&uacute;tbol</h3>
+
+<p>
+Compa&ntilde;erismo, estrategia, disciplina y trabajo colectivo.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="disciplina">
+
+<img src="voley.jpg" alt="Voleibol">
+
+<div class="disciplina-contenido">
+
+<h3>Voleibol</h3>
+
+<p>
+Coordinaci&oacute;n, comunicaci&oacute;n y cooperaci&oacute;n dentro de la cancha.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="disciplina">
+
+<img src="olimpiadas.jpg" alt="Olimpiadas escolares">
+
+<div class="disciplina-contenido">
+
+<h3>Olimpiadas</h3>
+
+<p>
+Encuentros que fortalecen la participaci&oacute;n y el esp&iacute;ritu deportivo.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="encabezado">
+
+<small>BENEFICIOS</small>
+
+<h2>Lo que aprendemos a trav&eacute;s del deporte</h2>
+
+<div class="linea"></div>
+
+</section>
+
+
+<section class="beneficios">
+
+<div class="beneficio">
+
+<span class="numero">01</span>
+
+<h3>Condici&oacute;n f&iacute;sica</h3>
+
+<p>
+Favorece el desarrollo de capacidades f&iacute;sicas y promueve
+una vida activa y saludable.
+</p>
+
+</div>
+
+
+<div class="beneficio">
+
+<span class="numero">02</span>
+
+<h3>Trabajo en equipo</h3>
+
+<p>
+Permite aprender a colaborar, comunicarse y alcanzar objetivos
+junto con los compa&ntilde;eros.
+</p>
+
+</div>
+
+
+<div class="beneficio">
+
+<span class="numero">03</span>
+
+<h3>Disciplina</h3>
+
+<p>
+Fortalece la constancia, el compromiso y la responsabilidad
+durante cada actividad.
+</p>
+
+</div>
+
+
+<div class="beneficio">
+
+<span class="numero">04</span>
+
+<h3>Convivencia</h3>
+
+<p>
+Genera espacios de integraci&oacute;n, respeto y compañerismo
+entre los miembros de la comunidad educativa.
+</p>
+
+</div>
+
+</section>
+
+
+<section class="encabezado">
+
+<small>GALER&Iacute;A INSTITUCIONAL</small>
+
+<h2>Momentos que nos representan</h2>
+
+<div class="linea"></div>
+
+<p>
+Una mirada a las actividades, encuentros y momentos que forman
+parte de la vida de nuestra comunidad educativa.
+</p>
+
+</section>
+
+
+<section class="galeria">
+
+<div class="galeria-item grande">
+
+<img src="actividades.jpg" alt="Actividades escolares">
+
+<span class="galeria-titulo">
+Actividades institucionales
+</span>
+
+</div>
+
+
+<div class="galeria-item">
+
+<img src="comunidad.jpg" alt="Comunidad educativa">
+
+<span class="galeria-titulo">
+Comunidad educativa
+</span>
+
+</div>
+
+
+<div class="galeria-item">
+
+<img src="eventos.jpg" alt="Eventos institucionales">
+
+<span class="galeria-titulo">
+Eventos
+</span>
+
+</div>
+
+
+<div class="galeria-item">
+
+<img src="verbena.jpg" alt="Verbena">
+
+<span class="galeria-titulo">
+Verbena
+</span>
+
+</div>
+
+
+<div class="galeria-item">
+
+<img src="madres.jpg" alt="Actividades con madres">
+
+<span class="galeria-titulo">
+Comunidad y familias
+</span>
+
+</div>
+
+
+<div class="galeria-item">
+
+<img src="institucion.jpg" alt="Instituci&oacute;n educativa">
+
+<span class="galeria-titulo">
+Nuestra instituci&oacute;n
+</span>
+
+</div>
+
+
+<div class="galeria-item">
+
+<img src="simulacro.jpg" alt="Simulacro institucional">
+
+<span class="galeria-titulo">
+Prevenci&oacute;n y seguridad
+</span>
+
+</div>
+
+</section>
+
+
+<section class="encabezado">
+
+<small>VIDA INSTITUCIONAL</small>
+
+<h2>Eventos que fortalecen nuestra comunidad</h2>
+
+<div class="linea"></div>
+
+</section>
+
+
+<section class="eventos">
+
+<div class="evento">
+
+<img src="juramento.jpg" alt="Juramento">
+
+<div class="evento-texto">
+
+<small>ACTO INSTITUCIONAL</small>
+
+<h3>Juramento</h3>
+
+<p>
+Los actos institucionales fortalecen el sentido de pertenencia,
+el respeto y el compromiso de nuestros estudiantes.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="evento">
+
+<img src="seguridad.jpg" alt="Seguridad">
+
+<div class="evento-texto">
+
+<small>PREVENCI&Oacute;N</small>
+
+<h3>Seguridad y prevenci&oacute;n</h3>
+
+<p>
+La comunidad educativa participa en actividades orientadas
+a fortalecer la seguridad y la preparaci&oacute;n ante diferentes situaciones.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="evento">
+
+<img src="lectura.jpg" alt="Lectura">
+
+<div class="evento-texto">
+
+<small>FORMACI&Oacute;N</small>
+
+<h3>Lectura y aprendizaje</h3>
+
+<p>
+La formaci&oacute;n integral tambi&eacute;n incluye actividades culturales
+y educativas que complementan el desarrollo estudiantil.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="evento">
+
+<img src="voley.jpg" alt="Actividad deportiva">
+
+<div class="evento-texto">
+
+<small>DEPORTE</small>
+
+<h3>Encuentros deportivos</h3>
+
+<p>
+Los encuentros deportivos generan espacios de integraci&oacute;n,
+competencia responsable y convivencia entre estudiantes.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="mensaje">
+
+<h2>
+&iexcl;El deporte nos une y nos ayuda a crecer!
+</h2>
+
+<p>
+UNIDAD EDUCATIVA FISCAL "PROVINCIA DE BOL&Iacute;VAR"
+</p>
+
+</section>
+
+</div>
+
+</body>
+
+</html>
+

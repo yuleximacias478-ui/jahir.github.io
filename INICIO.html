@@ -1,0 +1,688 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inicio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #f4f5f7;
+    color: #333333;
+}
+
+.contenedor {
+    width: 92%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 38px 0 50px;
+}
+
+.hero {
+    position: relative;
+    min-height: 390px;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    overflow: hidden;
+    border-radius: 25px;
+    background: linear-gradient(125deg, #650000, #a90000 55%, #d00000);
+    box-shadow: 0 18px 45px rgba(80,0,0,0.25);
+    margin-bottom: 35px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    right: -100px;
+    top: -120px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(212,175,55,0.35);
+    border-radius: 50%;
+    right: 90px;
+    bottom: -120px;
+}
+
+.hero-texto {
+    position: relative;
+    z-index: 2;
+    padding: 55px 45px;
+    color: white;
+}
+
+.hero-etiqueta {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 30px;
+    color: #f4d77a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 38px;
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #f0d16b;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 20px 0 0;
+    line-height: 1.8;
+    font-size: 15px;
+    color: #f9eeee;
+}
+
+.hero-boton {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 22px;
+    background: white;
+    color: #8c0000;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+    transition: 0.3s;
+}
+
+.hero-boton:hover {
+    background: #f2d36f;
+    color: #650000;
+    transform: translateY(-3px);
+}
+
+.hero-imagen {
+    position: relative;
+    min-height: 390px;
+    overflow: hidden;
+}
+
+.hero-imagen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(105,0,0,0.45), transparent 55%);
+}
+
+.hero-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.hero:hover .hero-imagen img {
+    transform: scale(1.04);
+}
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 55px;
+}
+
+.estadistica {
+    position: relative;
+    background: white;
+    padding: 22px 15px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    border-bottom: 4px solid #a90000;
+    transition: 0.3s;
+}
+
+.estadistica:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.estadistica strong {
+    display: block;
+    color: #a00000;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.estadistica span {
+    display: block;
+    margin-top: 6px;
+    color: #666666;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.encabezado {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.encabezado small {
+    color: #b00000;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.encabezado h2 {
+    margin: 8px 0;
+    color: #650000;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.linea {
+    width: 65px;
+    height: 4px;
+    margin: 14px auto;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #a90000, #d4af37);
+}
+
+.encabezado p {
+    max-width: 850px;
+    margin: 15px auto 0;
+    line-height: 1.8;
+    font-size: 14px;
+    color: #666666;
+}
+
+.presentacion {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+    align-items: center;
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 55px;
+}
+
+.imagen {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.imagen img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.imagen:hover img {
+    transform: scale(1.05);
+}
+
+.imagen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 3px solid rgba(212,175,55,0.45);
+    border-radius: 16px;
+    pointer-events: none;
+}
+
+.texto h3 {
+    margin: 0 0 15px;
+    color: #8c0000;
+    font-size: 23px;
+}
+
+.texto p {
+    margin: 0 0 15px;
+    line-height: 1.8;
+    font-size: 14px;
+    text-align: justify;
+    color: #555555;
+}
+
+.especialidades {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 55px;
+}
+
+.especialidad {
+    position: relative;
+    overflow: hidden;
+    padding: 28px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.07);
+    border-top: 4px solid #a90000;
+    transition: 0.3s;
+}
+
+.especialidad:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+}
+
+.especialidad::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: -40px;
+    bottom: -40px;
+    border-radius: 50%;
+    border: 15px solid rgba(212,175,55,0.12);
+}
+
+.especialidad h3 {
+    margin: 0 0 10px;
+    color: #8d0000;
+    font-size: 19px;
+}
+
+.especialidad p {
+    margin: 0;
+    color: #666666;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.valores {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 35px;
+    align-items: center;
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 45px;
+}
+
+.lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.valor {
+    padding: 17px;
+    background: #fafafa;
+    border-radius: 12px;
+    border-left: 4px solid #d4af37;
+    transition: 0.3s;
+}
+
+.valor:hover {
+    background: #fff5f5;
+    transform: translateX(5px);
+}
+
+.valor b {
+    display: block;
+    color: #9b0000;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.valor p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.55;
+    color: #666666;
+}
+
+.frase {
+    position: relative;
+    overflow: hidden;
+    padding: 42px 25px;
+    text-align: center;
+    border-radius: 22px;
+    background: linear-gradient(125deg, #620000, #a90000);
+    color: white;
+    box-shadow: 0 15px 35px rgba(80,0,0,0.2);
+}
+
+.frase::before {
+    content: "";
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+    left: -100px;
+    top: -100px;
+}
+
+.frase h3 {
+    position: relative;
+    margin: 0 0 12px;
+    font-size: 23px;
+}
+
+.frase p {
+    position: relative;
+    margin: 0;
+    color: #f1d36f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+@media (max-width: 950px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-imagen {
+        min-height: 280px;
+    }
+
+    .estadisticas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .presentacion,
+    .valores {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .contenedor {
+        width: 94%;
+        padding-top: 20px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero-texto {
+        padding: 35px 25px;
+    }
+
+    .estadisticas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .especialidades,
+    .lista {
+        grid-template-columns: 1fr;
+    }
+
+    .encabezado h2 {
+        font-size: 25px;
+    }
+
+    .imagen img {
+        height: 250px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<section class="hero">
+
+<div class="hero-texto">
+
+<div class="hero-etiqueta">
+UNIDAD EDUCATIVA FISCAL
+</div>
+
+<h1>
+Provincia de <span>Bol&iacute;var</span>
+</h1>
+
+<p>
+Educaci&oacute;n, tecnolog&iacute;a y valores para formar estudiantes
+preparados para los desaf&iacute;os del presente y del futuro.
+</p>
+
+<a href="#institucion" class="hero-boton">
+CONOCER NUESTRA INSTITUCI&Oacute;N
+</a>
+
+</div>
+
+<div class="hero-imagen">
+
+<img src="11.jpg" alt="Unidad Educativa Fiscal Provincia de Bol&iacute;var">
+
+</div>
+
+</section>
+
+<section class="estadisticas">
+
+<div class="estadistica">
+<strong>01</strong>
+<span>Educaci&oacute;n de calidad</span>
+</div>
+
+<div class="estadistica">
+<strong>02</strong>
+<span>Formaci&oacute;n t&eacute;cnica</span>
+</div>
+
+<div class="estadistica">
+<strong>03</strong>
+<span>Innovaci&oacute;n y tecnolog&iacute;a</span>
+</div>
+
+<div class="estadistica">
+<strong>04</strong>
+<span>Valores institucionales</span>
+</div>
+
+</section>
+
+<section class="encabezado" id="institucion">
+
+<small>NUESTRA INSTITUCI&Oacute;N</small>
+
+<h2>Educaci&oacute;n que deja huella</h2>
+
+<div class="linea"></div>
+
+<p>
+Nuestra instituci&oacute;n trabaja para brindar una educaci&oacute;n integral,
+fortaleciendo los conocimientos acad&eacute;micos, t&eacute;cnicos y humanos
+de nuestros estudiantes.
+</p>
+
+</section>
+
+<section class="presentacion">
+
+<div class="imagen">
+
+<img src="10.jpg" alt="Estudiantes de la instituci&oacute;n">
+
+</div>
+
+<div class="texto">
+
+<h3>Formamos para el presente y el futuro</h3>
+
+<p>
+Somos una instituci&oacute;n que ofrece Bachillerato T&eacute;cnico
+en las especialidades de Contabilidad e Inform&aacute;tica.
+Contamos con docentes comprometidos con la educaci&oacute;n
+y con el desarrollo de nuevos conocimientos mediante
+el uso responsable de la tecnolog&iacute;a.
+</p>
+
+<p>
+Nuestro prop&oacute;sito es proporcionar herramientas que
+permitan a los estudiantes desarrollar sus capacidades,
+fortalecer su pensamiento cr&iacute;tico y prepararse para
+nuevos retos acad&eacute;micos y profesionales.
+</p>
+
+</div>
+
+</section>
+
+<section class="encabezado">
+
+<small>FORMACI&Oacute;N ACAD&Eacute;MICA</small>
+
+<h2>Nuestras especialidades</h2>
+
+<div class="linea"></div>
+
+</section>
+
+<section class="especialidades">
+
+<div class="especialidad">
+
+<h3>Contabilidad</h3>
+
+<p>
+Desarrollo de conocimientos relacionados con procesos
+contables, administrativos y financieros, fortaleciendo
+la responsabilidad, organizaci&oacute;n y capacidad de an&aacute;lisis.
+</p>
+
+</div>
+
+<div class="especialidad">
+
+<h3>Inform&aacute;tica</h3>
+
+<p>
+Formaci&oacute;n orientada al uso de herramientas tecnol&oacute;gicas,
+desarrollo de conocimientos inform&aacute;ticos y resoluci&oacute;n
+de problemas mediante la tecnolog&iacute;a.
+</p>
+
+</div>
+
+</section>
+
+<section class="encabezado">
+
+<small>NUESTRA IDENTIDAD</small>
+
+<h2>Valores institucionales</h2>
+
+<div class="linea"></div>
+
+<p>
+La educaci&oacute;n tambi&eacute;n significa aprender a convivir,
+respetar, colaborar y actuar de manera responsable.
+Estos valores forman parte de nuestra identidad.
+</p>
+
+</section>
+
+<section class="valores">
+
+<div class="imagen">
+
+<img src="11.jpg" alt="Comunidad educativa">
+
+</div>
+
+<div class="lista">
+
+<div class="valor">
+<b>Responsabilidad</b>
+<p>Cumplimos nuestras obligaciones con compromiso y puntualidad.</p>
+</div>
+
+<div class="valor">
+<b>Tolerancia</b>
+<p>Respetamos las diferentes opiniones e ideas de los dem&aacute;s.</p>
+</div>
+
+<div class="valor">
+<b>Justicia</b>
+<p>Promovemos un trato justo y respetuoso para todos.</p>
+</div>
+
+<div class="valor">
+<b>Honestidad</b>
+<p>Actuamos siempre con sinceridad y transparencia.</p>
+</div>
+
+<div class="valor">
+<b>Autonom&iacute;a</b>
+<p>Desarrollamos la capacidad de pensar y tomar decisiones responsables.</p>
+</div>
+
+<div class="valor">
+<b>Solidaridad</b>
+<p>Ayudamos a nuestros compa&ntilde;eros y fomentamos el trabajo en equipo.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="frase">
+
+<h3>
+Educaci&oacute;n que forma, valores que transforman.
+</h3>
+
+<p>
+UNIDAD EDUCATIVA FISCAL "PROVINCIA DE BOL&Iacute;VAR"
+</p>
+
+</section>
+
+</div>
+
+</body>
+
+</html>
